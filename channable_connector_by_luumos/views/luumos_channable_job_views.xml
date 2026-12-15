@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="luumos_channable_job_view_list" model="ir.ui.view">
+        <field name="name">luumos.channable.job.list</field>
+        <field name="model">luumos.channable.job</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0">
+                <header>
+                    <button name="action_retry" type="object" string="Try Again" groups="sales_team.group_sale_manager"/>
+                    <button name="action_cancel" type="object" string="Cancel" groups="sales_team.group_sale_manager"/>
+                </header>
+                <field name="create_date"/>
+                <field name="job_type"/>
+                <field name="sale_id"/>
+                <field name="external_id"/>
+                <field name="connector_id" optional="hide"/>
+                <field name="attempts" optional="show"/>
+                <field name="next_attempt" optional="show"/>
+                <field name="note"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"
+                       decoration-danger="state == 'failed'" decoration-info="state == 'pending'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="luumos_channable_job_view_form" model="ir.ui.view">
+        <field name="name">luumos.channable.job.form</field>
+        <field name="model">luumos.channable.job</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <header>
+                    <button name="action_retry" type="object" string="Try Again" class="btn-primary"
+                            invisible="state == 'done'" groups="sales_team.group_sale_manager"/>
+                    <button name="action_cancel" type="object" string="Cancel"
+                            invisible="state not in ('pending', 'failed')" groups="sales_team.group_sale_manager"/>
+                    <field name="state" widget="statusbar" statusbar_visible="pending,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="connector_id"/>
+                            <field name="job_type"/>
+                            <field name="external_id"/>
+                            <field name="sale_id" invisible="not sale_id"/>
+                            <field name="picking_id" invisible="not picking_id"/>
+                            <field name="return_id" invisible="not return_id"/>
+                        </group>
+                        <group>
+                            <field name="create_date"/>
+                            <field name="attempts"/>
+                            <field name="next_attempt" invisible="state != 'pending'"/>
+                            <field name="note" invisible="not note"/>
+                        </group>
+                    </group>
+                    <field name="log_ids" groups="sales_team.group_sale_manager">
+                        <list>
+                            <field name="create_date"/>
+                            <field name="method"/>
+                            <field name="path"/>
+                            <field name="status_code"/>
+                            <field name="error"/>
+                        </list>
+                    </field>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="luumos_channable_job_view_search" model="ir.ui.view">
+        <field name="name">luumos.channable.job.search</field>
+        <field name="model">luumos.channable.job</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="sale_id"/>
+                <field name="external_id"/>
+                <field name="note"/>
+                <filter name="pending" string="To Do" domain="[('state', '=', 'pending')]"/>
+                <filter name="failed" string="Failed" domain="[('state', '=', 'failed')]"/>
+                <filter name="retrying" string="Had a Problem" domain="[('state', '=', 'pending'), ('attempts', '>', 0)]"/>
+                <separator/>
+                <filter name="created" string="Date" date="create_date"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_type" string="Task" context="{'group_by': 'job_type'}"/>
+                    <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="group_connector" string="Connection" context="{'group_by': 'connector_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_luumos_channable_job" model="ir.actions.act_window">
+        <field name="name">Tasks</field>
+        <field name="res_model">luumos.channable.job</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Nothing to do</p>
+            <p>Orders to read, and shipments, cancellations and return decisions on their way to
+               the marketplace, appear here.</p>
+        </field>
+    </record>
+</odoo>

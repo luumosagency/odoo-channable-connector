@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Active from the start: they only touch connections that are tested, and only
+         the directions that are switched on there. -->
+    <record id="ir_cron_process" model="ir.cron">
+        <field name="name">Channable: Work Through Tasks</field>
+        <field name="model_id" ref="model_luumos_channable_job"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_process()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">minutes</field>
+    </record>
+    <record id="ir_cron_pull_orders" model="ir.cron">
+        <field name="name">Channable: Import Orders</field>
+        <field name="model_id" ref="model_luumos_channable_connector"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_pull_orders()</field>
+        <field name="interval_number">5</field>
+        <field name="interval_type">minutes</field>
+    </record>
+    <record id="ir_cron_pull_returns" model="ir.cron">
+        <field name="name">Channable: Import Returns</field>
+        <field name="model_id" ref="model_luumos_channable_connector"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_pull_returns()</field>
+        <field name="interval_number">30</field>
+        <field name="interval_type">minutes</field>
+    </record>
+    <record id="ir_cron_push_stock" model="ir.cron">
+        <field name="name">Channable: Send Stock</field>
+        <field name="model_id" ref="model_luumos_channable_connector"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_push_stock()</field>
+        <field name="interval_number">5</field>
+        <field name="interval_type">minutes</field>
+    </record>
+    <record id="ir_cron_clean_up" model="ir.cron">
+        <field name="name">Channable: Clean Up</field>
+        <field name="model_id" ref="model_luumos_channable_connector"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_clean_up()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+</odoo>

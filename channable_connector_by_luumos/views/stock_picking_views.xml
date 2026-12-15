@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_picking_view_form" model="ir.ui.view">
+        <field name="name">stock.picking.form.luumos.channable</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='extra']/group" position="inside">
+                <group string="Marketplace" name="luumos_channable" invisible="not luumos_channable_marketplace">
+                    <field name="luumos_channable_marketplace"/>
+                    <field name="luumos_channable_shipment"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="stock_picking_view_search" model="ir.ui.view">
+        <field name="name">stock.picking.search.luumos.channable</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_internal_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group" position="before">
+                <separator/>
+                <filter name="luumos_channable_waiting" string="Marketplace: No Tracking Number"
+                        domain="[('luumos_channable_shipment', '=', 'waiting')]"/>
+                <filter name="luumos_channable_failed" string="Marketplace: Not Sent"
+                        domain="[('luumos_channable_shipment', '=', 'failed')]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="luumos_channable_connector_view_list" model="ir.ui.view">
+        <field name="name">luumos.channable.connector.list</field>
+        <field name="model">luumos.channable.connector</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="channable_project_id"/>
+                <field name="order_count"/>
+                <field name="failed_job_count" decoration-danger="failed_job_count"/>
+                <field name="state" widget="badge" decoration-success="state == 'connected'"
+                       decoration-danger="state == 'error'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="luumos_channable_connector_view_form" model="ir.ui.view">
+        <field name="name">luumos.channable.connector.form</field>
+        <field name="model">luumos.channable.connector</field>
+        <field name="arch" type="xml">
+            <form string="Channable Connection">
+                <header>
+                    <button name="action_test_connection" type="object" string="Test Connection"
+                            class="btn-primary" invisible="state == 'connected'"
+                            groups="sales_team.group_sale_manager"/>
+                    <button name="action_test_connection" type="object" string="Test Connection"
+                            invisible="state != 'connected'" groups="sales_team.group_sale_manager"/>
+                    <button name="action_import_orders" type="object" string="Import Orders"
+                            invisible="state != 'connected'" groups="sales_team.group_sale_manager"/>
+                    <button name="action_import_returns" type="object" string="Import Returns"
+                            invisible="state != 'connected'" groups="sales_team.group_sale_manager"/>
+                    <button name="action_push_stock" type="object" string="Send All Stock"
+                            invisible="state != 'connected'" groups="sales_team.group_sale_manager"
+                            confirm="This sends the stock of every offered product to your marketplaces. Continue?"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,connected"/>
+                </header>
+                <div class="alert alert-danger mb-0" role="alert" invisible="not last_error">
+                    <field name="last_error"/>
+                </div>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_orders" type="object" class="oe_stat_button" icon="fa-shopping-cart">
+                            <field name="order_count" widget="statinfo" string="Orders"/>
+                        </button>
+                        <button name="action_view_returns" type="object" class="oe_stat_button" icon="fa-undo">
+                            <field name="return_count" widget="statinfo" string="Returns"/>
+                        </button>
+                        <button name="action_view_listings" type="object" class="oe_stat_button" icon="fa-cubes">
+                            <field name="listing_count" widget="statinfo" string="Products"/>
+                        </button>
+                        <button name="action_view_failed_jobs" type="object" class="oe_stat_button"
+                                icon="fa-exclamation-triangle" invisible="not failed_job_count">
+                            <field name="failed_job_count" widget="statinfo" string="Failed Tasks"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Marketplaces Europe"/></h1>
+                    </div>
+                    <group>
+                        <group string="Channable">
+                            <field name="active" invisible="1"/>
+                            <field name="api_token" password="True" autocomplete="off"/>
+                            <field name="channable_company_id"/>
+                            <field name="channable_project_id"/>
+                        </group>
+                        <group string="General">
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="user_id"/>
+                            <field name="item_field"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Orders" name="orders">
+                            <group>
+                                <group string="Import">
+                                    <field name="import_orders"/>
+                                    <field name="import_from" invisible="not import_orders" required="import_orders"/>
+                                    <field name="marketplace_filter" invisible="not import_orders"/>
+                                    <field name="auto_confirm" invisible="not import_orders"/>
+                                    <field name="import_test_orders" invisible="not import_orders"/>
+                                </group>
+                                <group string="Sales Order">
+                                    <field name="warehouse_id" groups="stock.group_stock_multi_warehouses"/>
+                                    <field name="carrier_id"/>
+                                    <field name="team_id"/>
+                                    <field name="pricelist_id" groups="product.group_product_pricelist"/>
+                                </group>
+                                <group string="Prices">
+                                    <field name="prices_include_tax"/>
+                                    <field name="shipping_product_id"/>
+                                    <field name="fee_product_id"/>
+                                    <field name="discount_product_id"/>
+                                </group>
+                                <group string="Back to the Marketplace">
+                                    <field name="push_shipments"/>
+                                    <field name="require_tracking" invisible="not push_shipments"/>
+                                    <field name="push_cancellations"/>
+                                    <field name="cancel_delay" invisible="not push_cancellations"/>
+                                    <button name="action_update_transporters" type="object" colspan="2"
+                                            string="Update Transporter List" class="btn-link ps-0"
+                                            icon="fa-refresh" invisible="state != 'connected'"
+                                            groups="sales_team.group_sale_manager"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Returns" name="returns">
+                            <group>
+                                <group>
+                                    <field name="import_returns"/>
+                                    <field name="returns_from" invisible="not import_returns" required="import_returns"/>
+                                </group>
+                                <group>
+                                    <field name="create_return_picking" invisible="not import_returns"/>
+                                    <field name="accept_on_receipt"
+                                           invisible="not import_returns or not create_return_picking"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Stock" name="stock">
+                            <group>
+                                <group>
+                                    <field name="push_stock"/>
+                                    <field name="stock_basis"/>
+                                    <field name="stock_location_id" groups="stock.group_stock_multi_locations"/>
+                                    <field name="stock_buffer"/>
+                                </group>
+                                <group>
+                                    <field name="category_ids" widget="many2many_tags"/>
+                                    <field name="full_stock_hours"/>
+                                    <field name="last_stock_push"/>
+                                    <field name="last_full_stock"/>
+                                </group>
+                            </group>
+                        </page>
+                        <page string="Product Feed" name="feed">
+                            <p class="text-muted">
+                                Channable reads products, prices and stock from this link. Add it as an
+                                XML import in your Channable project. Keep the link private.
+                            </p>
+                            <group>
+                                <group>
+                                    <field name="feed_enabled"/>
+                                    <field name="feed_pricelist_id" invisible="not feed_enabled"
+                                           groups="product.group_product_pricelist"/>
+                                    <field name="feed_include_cost" invisible="not feed_enabled"/>
+                                    <field name="feed_last_read" invisible="not feed_enabled"/>
+                                </group>
+                            </group>
+                            <group invisible="not feed_url" groups="sales_team.group_sale_manager">
+                                <field name="feed_url" widget="CopyClipboardChar"/>
+                                <button name="action_new_feed_token" type="object" string="Create a New Link"
+                                        class="btn-link ps-0" icon="fa-refresh" colspan="2"
+                                        groups="sales_team.group_sale_manager"
+                                        confirm="The current link stops working. You have to enter the new one in Channable. Continue?"/>
+                            </group>
+                        </page>
+                        <page string="Log" name="log">
+                            <group>
+                                <group>
+                                    <field name="keep_logs_days"/>
+                                    <field name="log_payloads"/>
+                                </group>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_luumos_channable_connector" model="ir.actions.act_window">
+        <field name="name">Connections</field>
+        <field name="res_model">luumos.channable.connector</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Connect your first Channable project</p>
+            <p>You find the company ID and the API token under Company settings, Channable API,
+               and the project ID in the settings of the project.</p>
+        </field>
+    </record>
+</odoo>

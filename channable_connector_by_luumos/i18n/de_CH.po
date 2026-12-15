@@ -1,0 +1,29 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 02:42+0000\n"
+"PO-Revision-Date: 2026-12-15 02:42+0000\n"
+"Last-Translator: Luumos\n"
+"Language-Team: Luumos\n"
+"Language: de_CH\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_include_cost
+msgid "Include Cost"
+msgstr "Kosten einschliessen"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_product_product__luumos_channable_exclude
+msgid ""
+"Leave this product out of the Channable stock updates and feed. If it was "
+"sent before, its stock is set to 0 once."
+msgstr ""
+"Dieses Produkt von den Channable-Bestandsaktualisierungen und vom Feed "
+"ausschliessen. Wurde es bereits gesendet, wird sein Bestand einmalig auf 0 "
+"gesetzt."

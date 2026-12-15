@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sale_order_view_form" model="ir.ui.view">
+        <field name="name">sale.order.form.luumos.channable</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_luumos_channable_returns" type="object" class="oe_stat_button"
+                        icon="fa-undo" invisible="not luumos_channable_return_count">
+                    <field name="luumos_channable_return_count" widget="statinfo" string="Marketplace Returns"/>
+                </button>
+            </div>
+            <xpath expr="//page[@name='other_information']/group" position="inside">
+                <group string="Marketplace" name="luumos_channable" invisible="not luumos_channable_order_id">
+                    <field name="luumos_channable_marketplace"/>
+                    <field name="luumos_channable_status"/>
+                    <field name="luumos_channable_unpaid" invisible="not luumos_channable_unpaid"/>
+                    <field name="luumos_channable_total"/>
+                    <field name="luumos_channable_order_id"/>
+                    <field name="luumos_channable_connector_id"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="sale_order_view_search" model="ir.ui.view">
+        <field name="name">sale.order.search.luumos.channable</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="luumos_channable_marketplace"/>
+            </field>
+            <xpath expr="//group" position="before">
+                <separator/>
+                <filter name="luumos_channable" string="Marketplace Orders"
+                        domain="[('luumos_channable_order_id', '!=', False)]"/>
+            </xpath>
+            <xpath expr="//group" position="inside">
+                <filter name="group_luumos_channable_marketplace" string="Marketplace"
+                        context="{'group_by': 'luumos_channable_marketplace'}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_luumos_channable_order" model="ir.actions.act_window">
+        <field name="name">Marketplace Orders</field>
+        <field name="res_model">sale.order</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('luumos_channable_order_id', '!=', False)]</field>
+        <field name="context">{'create': False}</field>
+    </record>
+</odoo>

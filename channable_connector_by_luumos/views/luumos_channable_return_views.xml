@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="luumos_channable_return_view_list" model="ir.ui.view">
+        <field name="name">luumos.channable.return.list</field>
+        <field name="model">luumos.channable.return</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0">
+                <field name="return_date"/>
+                <field name="name"/>
+                <field name="sale_id"/>
+                <field name="partner_id" optional="show"/>
+                <field name="product_id" optional="hide"/>
+                <field name="title"/>
+                <field name="quantity"/>
+                <field name="reason"/>
+                <field name="received_date" optional="show"/>
+                <field name="status" widget="badge" decoration-info="status == 'new'"
+                       decoration-success="status in ('accepted', 'exchanged', 'repaired', 'keeps')"
+                       decoration-danger="status == 'rejected'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="luumos_channable_return_view_form" model="ir.ui.view">
+        <field name="name">luumos.channable.return.form</field>
+        <field name="model">luumos.channable.return</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <header>
+                    <button name="action_accept" type="object" string="Accept" class="btn-primary"
+                            invisible="status not in ('new', 'processing') or decision"
+                            groups="sales_team.group_sale_salesman"
+                            confirm="The marketplace refunds the customer. Continue?"/>
+                    <button name="action_reject" type="object" string="Reject"
+                            invisible="status not in ('new', 'processing') or decision"
+                            groups="sales_team.group_sale_salesman"
+                            confirm="The marketplace tells the customer that the return is rejected. Continue?"/>
+                    <button name="action_exchanged" type="object" string="Exchanged"
+                            invisible="status not in ('new', 'processing') or decision"
+                            groups="sales_team.group_sale_salesman"/>
+                    <button name="action_repaired" type="object" string="Repaired"
+                            invisible="status not in ('new', 'processing') or decision"
+                            groups="sales_team.group_sale_salesman"/>
+                    <button name="action_keeps" type="object" string="Customer Keeps It"
+                            invisible="status not in ('new', 'processing') or decision"
+                            groups="sales_team.group_sale_salesman"/>
+                    <button name="action_cancelled" type="object" string="Cancel Return"
+                            invisible="status not in ('new', 'processing') or decision"
+                            groups="sales_team.group_sale_salesman"/>
+                    <button name="action_create_receipt" type="object" string="Create Receipt"
+                            invisible="picking_id or not sale_id or status not in ('new', 'processing')"
+                            groups="sales_team.group_sale_salesman"/>
+                    <field name="status" widget="statusbar" statusbar_visible="new,accepted"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="sale_id"/>
+                            <field name="partner_id"/>
+                            <field name="order_ref"/>
+                            <field name="return_date"/>
+                            <field name="picking_id"/>
+                            <field name="received_date"/>
+                            <field name="decision" invisible="not decision"/>
+                        </group>
+                        <group>
+                            <field name="product_id"/>
+                            <field name="title"/>
+                            <field name="item_id"/>
+                            <field name="quantity"/>
+                            <field name="reason"/>
+                            <field name="comment"/>
+                            <field name="connector_id"/>
+                            <field name="external_id"/>
+                        </group>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="luumos_channable_return_view_search" model="ir.ui.view">
+        <field name="name">luumos.channable.return.search</field>
+        <field name="model">luumos.channable.return</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="sale_id"/>
+                <field name="order_ref"/>
+                <field name="product_id"/>
+                <field name="reason"/>
+                <filter name="new" string="To Decide" domain="[('status', '=', 'new')]"/>
+                <filter name="received" string="Received, to Decide"
+                        domain="[('status', '=', 'new'), ('received_date', '!=', False)]"/>
+                <filter name="no_order" string="Without Order" domain="[('sale_id', '=', False)]"/>
+                <separator/>
+                <filter name="date" string="Date" date="return_date"/>
+                <group expand="0" string="Group By">
+                    <filter name="group_marketplace" string="Marketplace" context="{'group_by': 'marketplace'}"/>
+                    <filter name="group_reason" string="Reason" context="{'group_by': 'reason'}"/>
+                    <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_status" string="Status" context="{'group_by': 'status'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_luumos_channable_return" model="ir.actions.act_window">
+        <field name="name">Marketplace Returns</field>
+        <field name="res_model">luumos.channable.return</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_new': 1}</field>
+    </record>
+</odoo>

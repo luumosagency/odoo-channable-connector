@@ -1,0 +1,1980 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 02:42+0000\n"
+"PO-Revision-Date: 2026-12-15 02:42+0000\n"
+"Last-Translator: Luumos\n"
+"Language-Team: Luumos\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/stock_picking.py:0
+msgid ""
+"%s has a tracking number but no shipping method, so the marketplace cannot "
+"be told the carrier."
+msgstr ""
+"%s ha un codice di tracciabilità ma nessun metodo di spedizione, quindi non "
+"è possibile comunicare il vettore al marketplace."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid "%s has already been decided."
+msgstr "Per %s è già stata presa una decisione."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid ""
+"%s was shipped in part and Channable gave no item ids, so the rest has to be"
+" cancelled in Channable by hand."
+msgstr ""
+"%s è stato spedito in parte e Channable non ha fornito gli ID degli "
+"articoli, quindi il resto va annullato manualmente in Channable."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid "A marketplace return could not be imported"
+msgstr "Impossibile importare un reso del marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__api_token
+msgid "API Token"
+msgstr "Token API"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__decision__accepted
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Accept"
+msgstr "Accetta"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__accept_on_receipt
+msgid ""
+"Accept a return on the marketplace as soon as all its units are received. "
+"The marketplace then refunds the customer."
+msgstr ""
+"Accetta un reso sul marketplace non appena tutte le sue unità sono state "
+"ricevute. Il marketplace rimborsa quindi il cliente."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__accept_on_receipt
+msgid "Accept on Receipt"
+msgstr "Accetta alla ricezione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__accepted
+msgid "Accepted"
+msgstr "Accettato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__state__error
+msgid "Access Refused"
+msgstr "Accesso rifiutato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_needaction
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_needaction
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_needaction
+msgid "Action Needed"
+msgstr "Azione richiesta"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__active
+msgid "Active"
+msgstr "Attivo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_ids
+msgid "Activities"
+msgstr "Attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_exception_decoration
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_exception_decoration
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decorazione eccezione attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_state
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_state
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_state
+msgid "Activity State"
+msgstr "Stato attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_type_icon
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_type_icon
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icona tipo di attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__feed_include_cost
+msgid ""
+"Adds the product cost, for margin rules in Channable. Anyone who has the "
+"feed link can read it."
+msgstr ""
+"Aggiunge il costo del prodotto, per le regole sui margini in Channable. "
+"Chiunque abbia il link del feed può leggerlo."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__import_test_orders
+msgid ""
+"Also import test and demo orders. Switch this on while you work with the "
+"Channable Sandbox."
+msgstr ""
+"Importa anche gli ordini di prova e demo. Attiva questa opzione mentre "
+"lavori con la Sandbox di Channable."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Archived"
+msgstr "In archivio"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_attachment_count
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_attachment_count
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_attachment_count
+msgid "Attachment Count"
+msgstr "Numero allegati"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__attempts
+msgid "Attempts"
+msgstr "Tentativi"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__awaiting_confirmation
+msgid "Awaiting Confirmation"
+msgstr "In attesa di conferma"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Back to the Marketplace"
+msgstr "Ritorno al marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__item_field__barcode
+msgid "Barcode"
+msgstr "Codice a barre"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__stock_picking__luumos_channable_shipment__queued
+msgid "Being Sent"
+msgstr "Invio in corso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__full_stock_hours
+msgid "Between these runs only changed quantities are sent. 0: never."
+msgstr ""
+"Tra un invio completo e l'altro vengono inviate solo le quantità modificate."
+" 0: mai."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_form
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_list
+msgid "Cancel"
+msgstr "Annulla"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Cancel Return"
+msgstr "Annulla reso"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Cancel the order here, or refuse the request on the marketplace."
+msgstr "Annulla l'ordine qui oppure rifiuta la richiesta sul marketplace."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__pending_cancellation
+msgid "Cancellation Being Sent"
+msgstr "Invio annullamento in corso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__state__cancelled
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__decision__cancelled
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__cancelled
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__cancelled
+msgid "Cancelled"
+msgstr "Annullato"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Cancelled on the marketplace"
+msgstr "Annullato sul marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "Cancelled on the marketplace through Channable."
+msgstr "Annullato sul marketplace tramite Channable."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Cancelled, because the marketplace cancelled the order."
+msgstr "Annullato perché il marketplace ha annullato l'ordine."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__push_cancellations
+msgid ""
+"Cancelling an order in Odoo cancels it on the marketplace after the waiting "
+"time. Set the order back to quotation to stop it."
+msgstr ""
+"Se annulli un ordine in Odoo, viene annullato anche sul marketplace dopo il "
+"tempo di attesa. Per fermare l'annullamento, riporta l'ordine a preventivo."
+
+#. module: channable_connector_by_luumos
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_root
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Channable"
+msgstr "Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__channable_company_id
+msgid "Channable Company ID"
+msgstr "ID azienda Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_luumos_channable_connector
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_connector_id
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Channable Connection"
+msgstr "Connessione Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__external_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__external_id
+msgid "Channable ID"
+msgstr "ID Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_order_id
+msgid "Channable Order"
+msgstr "Ordine Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order_line__luumos_channable_order_item_id
+msgid "Channable Order Item"
+msgstr "Articolo ordine Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__channable_project_id
+msgid "Channable Project ID"
+msgstr "ID progetto Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_luumos_channable_log
+msgid "Channable Request"
+msgstr "Richiesta Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_luumos_channable_listing
+msgid "Channable Stock Update"
+msgstr "Aggiornamento giacenza Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_luumos_channable_job
+msgid "Channable Task"
+msgstr "Lavoro Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_luumos_channable_transporter
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_delivery_carrier__luumos_channable_transporter_id
+msgid "Channable Transporter"
+msgstr "Vettore Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__marketplace_filter
+msgid ""
+"Channable channel names, separated by commas, for example: bol, amazon, "
+"kaufland. Empty: all marketplaces."
+msgstr ""
+"Nomi dei canali Channable, separati da virgole, ad esempio: bol, amazon, "
+"kaufland. Vuoto: tutti i marketplace."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/stock_picking.py:0
+msgid ""
+"Channable gave no item ids for this order. It is sent as shipped with the "
+"last delivery."
+msgstr ""
+"Channable non ha fornito gli ID degli articoli per questo ordine. Verrà "
+"segnalato come spedito con l'ultima consegna."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Channable has already removed the customer data of this order."
+msgstr "Channable ha già rimosso i dati del cliente di questo ordine."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid ""
+"Channable reads products, prices and stock from this link. Add it as an\n"
+"                                XML import in your Channable project. Keep the link private."
+msgstr ""
+"Channable legge prodotti, prezzi e giacenza da questo link. Aggiungilo come\n"
+"                                importazione XML nel tuo progetto Channable. Non condividere il link con altri."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+msgid "Channable refuses the access"
+msgstr "Channable rifiuta l'accesso"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid "Channable return %(id)s: %(error)s"
+msgstr "Reso Channable %(id)s: %(error)s"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "Channable: %s"
+msgstr "Channable: %s"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.server,name:channable_connector_by_luumos.ir_cron_clean_up_ir_actions_server
+msgid "Channable: Clean Up"
+msgstr "Channable: pulizia"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.server,name:channable_connector_by_luumos.ir_cron_pull_orders_ir_actions_server
+msgid "Channable: Import Orders"
+msgstr "Channable: importa ordini"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.server,name:channable_connector_by_luumos.ir_cron_pull_returns_ir_actions_server
+msgid "Channable: Import Returns"
+msgstr "Channable: importa resi"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.server,name:channable_connector_by_luumos.ir_cron_push_stock_ir_actions_server
+msgid "Channable: Send Stock"
+msgstr "Channable: invia giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.server,name:channable_connector_by_luumos.ir_cron_process_ir_actions_server
+msgid "Channable: Work Through Tasks"
+msgstr "Channable: elabora lavori"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Check the marketplace order"
+msgstr "Controlla l'ordine del marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/stock_picking.py:0
+msgid "Choose the Channable transporter on the shipping method “%s”."
+msgstr "Scegli il vettore Channable nel metodo di spedizione “%s”."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Choose the product for “%s” on the Channable connection."
+msgstr "Scegli il prodotto per “%s” nella connessione Channable."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__code
+msgid "Code"
+msgstr "Codice"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__comment
+msgid "Comment"
+msgstr "Commento"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__company_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__company_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__company_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__company_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__company_id
+msgid "Company"
+msgstr "Azienda"
+
+#. module: channable_connector_by_luumos
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_configuration
+msgid "Configuration"
+msgstr "Configurazione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__auto_confirm
+msgid "Confirm Orders"
+msgstr "Conferma ordini"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__auto_confirm
+msgid ""
+"Confirm imported orders at once. An order that is not paid yet, or whose "
+"total does not match the marketplace, stays a quotation."
+msgstr ""
+"Conferma subito gli ordini importati. Un ordine non ancora pagato, o il cui "
+"totale non corrisponde a quello del marketplace, resta un preventivo."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.actions.act_window,help:channable_connector_by_luumos.action_luumos_channable_connector
+msgid "Connect your first Channable project"
+msgstr "Collega il tuo primo progetto Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__state__connected
+msgid "Connected"
+msgstr "Connesso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__connector_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__connector_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__connector_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__connector_id
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_listing_view_search
+msgid "Connection"
+msgstr "Connessione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_connector
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_connectors
+msgid "Connections"
+msgstr "Connessioni"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__stock_location_id
+msgid ""
+"Count only this location and the ones below it. Empty: the warehouse of the "
+"orders, or all warehouses of the company."
+msgstr ""
+"Considera solo questa ubicazione e quelle sottostanti. Vuoto: il magazzino "
+"degli ordini oppure tutti i magazzini dell'azienda."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Create Receipt"
+msgstr "Crea ricezione"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Create a New Link"
+msgstr "Crea un nuovo link"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__create_return_picking
+msgid "Create the Receipt"
+msgstr "Crea la ricezione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__create_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__create_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__create_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__create_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__create_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__create_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__create_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__create_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__create_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__create_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__create_date
+msgid "Created on"
+msgstr "Data creazione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__partner_id
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__decision__keeps
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__keeps
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Customer Keeps It"
+msgstr "Il cliente lo tiene"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__cancellation_request
+msgid "Customer Wants to Cancel"
+msgstr "Il cliente vuole annullare"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_log_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Date"
+msgstr "Data"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__decision
+msgid "Decision on Its Way"
+msgstr "Decisione in corso di invio"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__discount_product_id
+msgid "Discount Product"
+msgstr "Prodotto sconto"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__display_name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__display_name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__display_name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__display_name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__display_name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__state__done
+msgid "Done"
+msgstr "Completato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__duration
+msgid "Duration (ms)"
+msgstr "Durata (ms)"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__error
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__error
+msgid "Error"
+msgstr "Errore"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_log_view_search
+msgid "Errors"
+msgstr "Errori"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "Everything in this delivery was already sent."
+msgstr "Tutto il contenuto di questa consegna è già stato inviato."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "Everything was already shipped, so nothing was cancelled."
+msgstr "Tutto era già stato spedito, quindi non è stato annullato nulla."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__decision__exchanged
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__exchanged
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Exchanged"
+msgstr "Sostituito"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__state__failed
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__stock_picking__luumos_channable_shipment__failed
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+msgid "Failed"
+msgstr "Non riuscito"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__failed_job_count
+msgid "Failed Job Count"
+msgstr "Numero lavori non riusciti"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Failed Tasks"
+msgstr "Lavori non riusciti"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__fee_product_id
+msgid "Fee Product"
+msgstr "Prodotto commissione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_url
+msgid "Feed Link"
+msgstr "Link del feed"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_pricelist_id
+msgid "Feed Pricelist"
+msgstr "Listino prezzi del feed"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_token
+msgid "Feed Token"
+msgstr "Token del feed"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+msgid "Fill in first: %s"
+msgstr "Compila prima: %s"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_follower_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_follower_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_follower_ids
+msgid "Followers"
+msgstr "Seguito da"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_partner_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_partner_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguito da (partner)"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__activity_type_icon
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__activity_type_icon
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona Font Awesome es. fa-tasks"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__fee_product_id
+msgid "For fees the marketplace charged to the customer."
+msgstr "Per le commissioni addebitate al cliente dal marketplace."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__stock_basis__virtual_available
+msgid "Forecast"
+msgstr "Previsione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__stock_basis__free_qty
+msgid "Free to use (on hand minus reserved)"
+msgstr "Utilizzabile (giacenza fisica meno quantità prenotata)"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "General"
+msgstr "Generale"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__user_id
+msgid ""
+"Gets a to-do when something needs a person: an unknown product, a price "
+"difference, a shipment the marketplace refused."
+msgstr ""
+"Riceve un'attività da svolgere quando serve l'intervento di una persona: un "
+"prodotto sconosciuto, una differenza di prezzo, una spedizione rifiutata dal"
+" marketplace."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Gift message"
+msgstr "Messaggio regalo"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_listing_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Group By"
+msgstr "Raggruppa per"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+msgid "Had a Problem"
+msgstr "Ha avuto un problema"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__manual
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__manual
+msgid "Handled by Hand"
+msgstr "Gestito manualmente"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__has_message
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__has_message
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__has_message
+msgid "Has Message"
+msgstr "Contiene messaggio"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__id
+msgid "ID"
+msgstr "ID"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_exception_icon
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_exception_icon
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_exception_icon
+msgid "Icon"
+msgstr "Icona"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__activity_exception_icon
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__activity_exception_icon
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icona per indicare un'attività eccezione."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__message_needaction
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__message_needaction
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Se selezionata, nuovi messaggi richiedono attenzione."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__message_has_error
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__message_has_sms_error
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__message_has_error
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__message_has_sms_error
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__message_has_error
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Se selezionata, alcuni messaggi presentano un errore di consegna."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Import"
+msgstr "Importazione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__import_orders
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Import Orders"
+msgstr "Importa ordini"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__import_returns
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Import Returns"
+msgstr "Importa resi"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__import_test_orders
+msgid "Import Test Orders"
+msgstr "Importa ordini di prova"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_include_cost
+msgid "Include Cost"
+msgstr "Includi costo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__item_field__default_code
+msgid "Internal Reference"
+msgstr "Riferimento interno"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_is_follower
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_is_follower
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_is_follower
+msgid "Is Follower"
+msgstr "Sta seguendo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__title
+msgid "Item"
+msgstr "Articolo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__item_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__item_id
+msgid "Item ID"
+msgstr "ID articolo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__item_field
+msgid "Item ID in Channable"
+msgstr "ID articolo in Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__job_id
+msgid "Job"
+msgstr "Lavoro"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__log_payloads
+msgid "Keep Full Requests"
+msgstr "Conserva richieste complete"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__keep_logs_days
+msgid "Keep Logs Days"
+msgstr "Giorni di conservazione dei log"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__last_error
+msgid "Last Error"
+msgstr "Ultimo errore"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__last_full_stock
+msgid "Last Full Update"
+msgstr "Ultimo aggiornamento completo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_last_read
+msgid "Last Read by Channable"
+msgstr "Ultima lettura da parte di Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__last_stock_push
+msgid "Last Stock Update"
+msgstr "Ultimo aggiornamento giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__write_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__write_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__write_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__write_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__write_uid
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__write_uid
+msgid "Last Updated by"
+msgstr "Ultimo aggiornamento di"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__write_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__write_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__write_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__write_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__write_date
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__write_date
+msgid "Last Updated on"
+msgstr "Ultimo aggiornamento il"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_product_product__luumos_channable_exclude
+msgid ""
+"Leave this product out of the Channable stock updates and feed. If it was "
+"sent before, its stock is set to 0 once."
+msgstr ""
+"Escludi questo prodotto dagli aggiornamenti della giacenza e dal feed di "
+"Channable. Se è già stato inviato in precedenza, la sua giacenza viene "
+"impostata una volta a 0."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__category_ids
+msgid ""
+"Limit stock updates and the feed to these categories and the ones below "
+"them. Empty: all products that can be sold."
+msgstr ""
+"Limita gli aggiornamenti della giacenza e il feed a queste categorie e a "
+"quelle sottostanti. Vuoto: tutti i prodotti vendibili."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__listing_count
+msgid "Listing Count"
+msgstr "Numero prodotti"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Log"
+msgstr "Log"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_return_count
+msgid "Luumos Channable Return Count"
+msgstr "Numero resi Luumos Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__marketplace
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_marketplace
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_stock_picking__luumos_channable_marketplace
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.sale_order_view_form
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.sale_order_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.stock_picking_view_form
+msgid "Marketplace"
+msgstr "Marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:product.template,name:channable_connector_by_luumos.product_marketplace_discount_product_template
+msgid "Marketplace Discount"
+msgstr "Sconto marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:product.template,name:channable_connector_by_luumos.product_marketplace_fee_product_template
+msgid "Marketplace Fee"
+msgstr "Commissione marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order_line__luumos_channable_item
+msgid "Marketplace Item"
+msgstr "Articolo marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__order_ref
+msgid "Marketplace Order"
+msgstr "Ordine marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_order
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.sale_order_view_search
+msgid "Marketplace Orders"
+msgstr "Ordini marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__prices_include_tax
+msgid "Marketplace Prices Include Tax"
+msgstr "Prezzi marketplace IVA inclusa"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_luumos_channable_return
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__marketplace_ref
+msgid "Marketplace Return"
+msgstr "Reso marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_return
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_return_ids
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.sale_order_view_form
+msgid "Marketplace Returns"
+msgstr "Resi marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_stock_picking__luumos_channable_shipment
+msgid "Marketplace Shipment"
+msgstr "Spedizione marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:product.template,name:channable_connector_by_luumos.product_marketplace_shipping_product_template
+msgid "Marketplace Shipping"
+msgstr "Spese di spedizione marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_status
+msgid "Marketplace Status"
+msgstr "Stato marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_total
+msgid "Marketplace Total"
+msgstr "Totale marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Marketplace order"
+msgstr "Ordine marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid "Marketplace return %(name)s. Reason: %(reason)s"
+msgstr "Reso marketplace %(name)s. Motivo: %(reason)s"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.stock_picking_view_search
+msgid "Marketplace: No Tracking Number"
+msgstr "Marketplace: senza codice di tracciabilità"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.stock_picking_view_search
+msgid "Marketplace: Not Sent"
+msgstr "Marketplace: non inviato"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.product_product_view_form
+msgid "Marketplaces"
+msgstr "Marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_has_error
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_has_error
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_has_error
+msgid "Message Delivery error"
+msgstr "Errore di consegna messaggio"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_ids
+msgid "Messages"
+msgstr "Messaggi"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__method
+msgid "Method"
+msgstr "Metodo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__my_activity_date_deadline
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__my_activity_date_deadline
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Scadenza mie attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__name
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_transporter__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_listing_view_search
+msgid "Never Sent"
+msgstr "Mai inviato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__new
+msgid "New"
+msgstr "Nuovo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_date_deadline
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_date_deadline
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Scadenza prossima attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_summary
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_summary
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_summary
+msgid "Next Activity Summary"
+msgstr "Riepilogo prossima attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_type_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_type_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipologia prossima attività"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__next_attempt
+msgid "Next Attempt"
+msgstr "Prossimo tentativo"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_listing_view_search
+msgid "No Longer Offered"
+msgstr "Non più in vendita"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/stock_picking.py:0
+msgid ""
+"No item of the order is complete with this delivery. It is sent with the "
+"delivery that brings the last unit."
+msgstr ""
+"Con questa consegna nessun articolo dell'ordine è completo. Verrà inviata "
+"insieme alla consegna che contiene l'ultima unità."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid ""
+"No product, or more than one, was found for: %s. The order is imported by "
+"itself once every item matches one product."
+msgstr ""
+"Nessun prodotto, o più di uno, trovato per: %s. L'ordine viene importato "
+"automaticamente non appena ogni articolo corrisponde a un solo prodotto."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid ""
+"No receipt was created: Odoo has no finished delivery of this product for "
+"the order."
+msgstr ""
+"Nessuna ricezione creata: in Odoo non esiste una consegna completata di "
+"questo prodotto per l'ordine."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.actions.act_window,help:channable_connector_by_luumos.action_luumos_channable_transporter
+msgid "No transporters yet"
+msgstr "Ancora nessun vettore"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__state__draft
+msgid "Not Connected"
+msgstr "Non connesso"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid ""
+"Not accepted automatically: %(done)s of %(wanted)s units were received."
+msgstr "Non accettato automaticamente: ricevute %(done)s unità su %(wanted)s."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_product_product__luumos_channable_exclude
+msgid "Not for Marketplaces"
+msgstr "Escludi dai marketplace"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+msgid ""
+"Nothing is exchanged until the connection works again. Tokens expire after "
+"one year: create a new one in Channable, enter it here and test the "
+"connection. Answer: %s"
+msgstr ""
+"Nessun dato viene scambiato finché la connessione non funziona di nuovo. I "
+"token scadono dopo un anno: creane uno nuovo in Channable, inseriscilo qui e"
+" prova la connessione. Risposta: %s"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.actions.act_window,help:channable_connector_by_luumos.action_luumos_channable_job
+msgid "Nothing to do"
+msgstr "Niente da fare"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_needaction_counter
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_needaction_counter
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Numero di azioni"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_has_error_counter
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_has_error_counter
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_has_error_counter
+msgid "Number of errors"
+msgstr "Numero di errori"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__message_needaction_counter
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__message_needaction_counter
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Numero di messaggi che richiedono un'azione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__message_has_error_counter
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__message_has_error_counter
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Numero di messaggi con errore di consegna"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__item_field__id
+msgid "Odoo Product ID"
+msgstr "ID prodotto Odoo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_listing__offered
+msgid ""
+"Off when the product is no longer sold through this connection. Its stock is"
+" then sent as 0 once."
+msgstr ""
+"Disattivato quando il prodotto non è più venduto tramite questa connessione."
+" La sua giacenza viene quindi inviata una volta come 0."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__offered
+msgid "Offered"
+msgstr "In vendita"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_connector__stock_basis__qty_available
+msgid "On hand"
+msgstr "Giacenza fisica"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__marketplace_filter
+msgid "Only These Marketplaces"
+msgstr "Solo questi marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__order_count
+msgid "Order Count"
+msgstr "Numero ordini"
+
+#. module: channable_connector_by_luumos
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_orders
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Orders"
+msgstr "Ordini"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__import_from
+msgid "Orders Since"
+msgstr "Ordini dal"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__import_from
+msgid ""
+"Orders changed before this moment are not imported. It moves forward after "
+"every successful import."
+msgstr ""
+"Gli ordini modificati prima di questo momento non vengono importati. La data"
+" avanza dopo ogni importazione riuscita."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.actions.act_window,help:channable_connector_by_luumos.action_luumos_channable_job
+msgid ""
+"Orders to read, and shipments, cancellations and return decisions on their way to\n"
+"               the marketplace, appear here."
+msgstr ""
+"Qui vengono visualizzati gli ordini da leggere, oltre a spedizioni, annullamenti e decisioni sui resi\n"
+"               in corso di invio al marketplace."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__partial
+msgid "Partial"
+msgstr "Parziale"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__path
+msgid "Path"
+msgstr "Percorso"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Payment"
+msgstr "Pagamento"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__pricelist_id
+msgid "Pricelist"
+msgstr "Listino prezzi"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Prices"
+msgstr "Prezzi"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Problem reported by Channable"
+msgstr "Problema segnalato da Channable"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__processing
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__processing
+msgid "Processing"
+msgstr "In elaborazione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__product_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__product_id
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Product"
+msgstr "Prodotto"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__category_ids
+msgid "Product Categories"
+msgstr "Categorie prodotto"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__feed_enabled
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Product Feed"
+msgstr "Feed prodotti"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_product_product
+msgid "Product Variant"
+msgstr "Variante prodotto"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Products"
+msgstr "Prodotti"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__quantity
+msgid "Quantity"
+msgstr "Quantità"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__quantity
+msgid "Quantity Sent"
+msgstr "Quantità inviata"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__job_type__order
+msgid "Read Order"
+msgstr "Leggi ordine"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__reason
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Reason"
+msgstr "Motivo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__picking_id
+msgid "Receipt"
+msgstr "Ricezione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__received_date
+msgid "Received On"
+msgstr "Ricevuto il"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Received, to Decide"
+msgstr "Ricevuti, da decidere"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__decision__rejected
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Reject"
+msgstr "Rifiuta"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__rejected
+msgid "Rejected"
+msgstr "Rifiutato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__decision__repaired
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_return__status__repaired
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "Repaired"
+msgstr "Riparato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__request
+msgid "Request"
+msgstr "Richiesta"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Requested delivery"
+msgstr "Consegna richiesta"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_log
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__log_ids
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_logs
+msgid "Requests"
+msgstr "Richieste"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__response
+msgid "Response"
+msgstr "Risposta"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__user_id
+msgid "Responsible"
+msgstr "Responsabile"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__activity_user_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__activity_user_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__activity_user_id
+msgid "Responsible User"
+msgstr "Utente responsabile"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__note
+msgid "Result"
+msgstr "Risultato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__return_id
+msgid "Return"
+msgstr "Reso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__return_count
+msgid "Return Count"
+msgstr "Numero resi"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__return_date
+msgid "Return Date"
+msgstr "Data reso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_returns
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Returns"
+msgstr "Resi"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__returns_from
+msgid "Returns Since"
+msgstr "Resi dal"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__message_has_sms_error
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__message_has_sms_error
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Errore di consegna SMS"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_sale_order
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__sale_id
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__sale_id
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Sales Order"
+msgstr "Ordine di vendita"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "Riga ordine di vendita"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__team_id
+msgid "Sales Team"
+msgstr "Team di vendita"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Send All Stock"
+msgstr "Invia tutta la giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__job_type__cancel
+msgid "Send Cancellation"
+msgstr "Invia annullamento"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__push_cancellations
+msgid "Send Cancellations"
+msgstr "Invia annullamenti"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__full_stock_hours
+msgid "Send Everything Again Every (Hours)"
+msgstr "Invia di nuovo tutto ogni (ore)"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__job_type__return_status
+msgid "Send Return Decision"
+msgstr "Invia decisione sul reso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__job_type__shipment
+msgid "Send Shipment"
+msgstr "Invia spedizione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__push_shipments
+msgid "Send Shipments"
+msgstr "Invia spedizioni"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__push_stock
+msgid "Send Stock"
+msgstr "Invia giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__require_tracking
+msgid "Send a shipment only once the delivery has a tracking number."
+msgstr ""
+"Invia una spedizione solo quando la consegna ha un codice di tracciabilità."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__stock_picking__luumos_channable_shipment__sent
+msgid "Sent"
+msgstr "Inviato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_listing__sent_date
+msgid "Sent On"
+msgstr "Inviato il"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_listing.py:0
+msgid "Several products use this item id. Nothing is sent until it is unique."
+msgstr ""
+"Più prodotti utilizzano questo ID articolo. Non viene inviato nulla finché "
+"non è univoco."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "Ship by"
+msgstr "Spedire entro"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__pending_shipment
+msgid "Shipment Being Sent"
+msgstr "Invio spedizione in corso"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order_line__luumos_channable_shipped
+msgid "Shipment Sent to Marketplace"
+msgstr "Spedizione inviata al marketplace"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__shipped
+msgid "Shipped"
+msgstr "Spedito"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__carrier_id
+msgid "Shipping Method"
+msgstr "Metodo di spedizione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_delivery_carrier
+msgid "Shipping Methods"
+msgstr "Metodi di spedizione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__shipping_product_id
+msgid "Shipping Product"
+msgstr "Prodotto spedizione"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__state
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__state
+msgid "State"
+msgstr "Stato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__status
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Status"
+msgstr "Stato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_log__status_code
+msgid "Status Code"
+msgstr "Codice di stato"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__activity_state
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__activity_state
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Stato basato sulle attività\n"
+"In ritardo: scadenza già superata\n"
+"Oggi: attività in data odierna\n"
+"Pianificato: attività future."
+
+#. module: channable_connector_by_luumos
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_listings
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Stock"
+msgstr "Giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__stock_basis
+msgid "Stock Basis"
+msgstr "Base di calcolo della giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__stock_buffer
+msgid "Stock Buffer"
+msgstr "Scorta di riserva"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__stock_location_id
+msgid "Stock Location"
+msgstr "Ubicazione di giacenza"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_listing
+msgid "Stock Updates"
+msgstr "Aggiornamenti giacenza"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__log_payloads
+msgid ""
+"Store request and response of successful calls too. They contain customer "
+"data, so use this only while you are looking for a problem. Failed calls are"
+" always stored in full."
+msgstr ""
+"Salva richiesta e risposta anche per le chiamate riuscite. Contengono dati "
+"dei clienti, quindi usa questa opzione solo mentre cerchi la causa di un "
+"problema. Le chiamate non riuscite vengono sempre salvate per intero."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__job_type
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+msgid "Task"
+msgstr "Lavoro"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_job
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_jobs
+msgid "Tasks"
+msgstr "Lavori"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Test Connection"
+msgstr "Prova connessione"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "Test the connection first."
+msgstr "Prova prima la connessione."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The address has no valid country code (%s)."
+msgstr "L'indirizzo non contiene un codice paese valido (%s)."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_delivery_carrier__luumos_channable_transporter_id
+msgid ""
+"The carrier the marketplace is told for shipments with this shipping method."
+msgstr ""
+"Il vettore comunicato al marketplace per le spedizioni con questo metodo di "
+"spedizione."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_connector.py:0
+msgid "The connection works."
+msgstr "La connessione funziona."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid ""
+"The current link stops working. You have to enter the new one in Channable. "
+"Continue?"
+msgstr ""
+"Il link attuale smetterà di funzionare. Dovrai inserire quello nuovo in "
+"Channable. Continuare?"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid "The customer returns %(quantity)s x %(item)s. Reason: %(reason)s"
+msgstr "Il cliente restituisce %(quantity)s x %(item)s. Motivo: %(reason)s"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_return.py:0
+msgid ""
+"The customer returns %(wanted)s units, but only %(left)s can come back from "
+"the delivery."
+msgstr ""
+"Il cliente restituisce %(wanted)s unità, ma dalla consegna ne possono "
+"rientrare solo %(left)s."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The customer wants to cancel"
+msgstr "Il cliente vuole annullare"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "The marketplace does not accept this decision any more: %s"
+msgstr "Il marketplace non accetta più questa decisione: %s"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The marketplace has not given the delivery address yet."
+msgstr "Il marketplace non ha ancora fornito l'indirizzo di consegna."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid "The marketplace refunds the customer. Continue?"
+msgstr "Il marketplace rimborserà il cliente. Continuare?"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The marketplace sent the VAT number %s, which is not valid."
+msgstr "Il marketplace ha inviato la partita IVA %s, che non è valida."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_form
+msgid ""
+"The marketplace tells the customer that the return is rejected. Continue?"
+msgstr ""
+"Il marketplace comunicherà al cliente che il reso è stato rifiutato. "
+"Continuare?"
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid ""
+"The marketplace total is %(marketplace)s, but Odoo calculates %(odoo)s. "
+"Check taxes, shipping and discounts, then confirm the order."
+msgstr ""
+"Il totale del marketplace è %(marketplace)s, ma Odoo calcola %(odoo)s. "
+"Controlla imposte, spedizione e sconti, quindi conferma l'ordine."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The order has no customer name."
+msgstr "L'ordine non contiene il nome del cliente."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The order has no items."
+msgstr "L'ordine non contiene articoli."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "The order is active again, so nothing was cancelled."
+msgstr "L'ordine è di nuovo attivo, quindi non è stato annullato nulla."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid "The order is in %s. Create a pricelist in this currency."
+msgstr "L'ordine è in %s. Crea un listino prezzi in questa valuta."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid ""
+"The order is not paid yet. It is checked again when the marketplace reports "
+"the payment."
+msgstr ""
+"L’ordine non è ancora pagato. Viene controllato di nuovo quando il "
+"marketplace comunica il pagamento."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/luumos_channable_job.py:0
+msgid "The order no longer has to be shipped, so it was not imported."
+msgstr "L'ordine non deve più essere spedito, quindi non è stato importato."
+
+#. module: channable_connector_by_luumos
+#. odoo-python
+#: code:addons/channable_connector_by_luumos/models/sale_order.py:0
+msgid ""
+"The order was cancelled on the marketplace, but it is already shipped or "
+"invoiced here. Stop the parcel or credit the invoice."
+msgstr ""
+"L'ordine è stato annullato sul marketplace, ma qui è già stato spedito o "
+"fatturato. Blocca il pacco o emetti una nota di credito per la fattura."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__item_field
+msgid ""
+"The product field that holds the item id of your Channable project. It "
+"identifies products in orders, stock updates and the feed."
+msgstr ""
+"Il campo del prodotto che contiene l'ID articolo del tuo progetto Channable."
+" Identifica i prodotti negli ordini, negli aggiornamenti della giacenza e "
+"nel feed."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.constraint,message:channable_connector_by_luumos.constraint_sale_order_luumos_channable_unique
+msgid "This Channable order was already imported."
+msgstr "Questo ordine Channable è già stato importato."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.constraint,message:channable_connector_by_luumos.constraint_luumos_channable_listing_product_unique
+msgid "This product is already listed for the connection."
+msgstr "Questo prodotto è già presente nell'elenco della connessione."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.constraint,message:channable_connector_by_luumos.constraint_luumos_channable_return_external_unique
+msgid "This return already exists."
+msgstr "Questo reso esiste già."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid ""
+"This sends the stock of every offered product to your marketplaces. "
+"Continue?"
+msgstr ""
+"La giacenza di tutti i prodotti in vendita verrà inviata ai tuoi "
+"marketplace. Continuare?"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.constraint,message:channable_connector_by_luumos.constraint_luumos_channable_transporter_code_unique
+msgid "This transporter already exists."
+msgstr "Questo vettore esiste già."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "To Decide"
+msgstr "Da decidere"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__luumos_channable_job__state__pending
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_search
+msgid "To Do"
+msgstr "Da fare"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__not_shipped
+msgid "To Ship"
+msgstr "Da spedire"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model,name:channable_connector_by_luumos.model_stock_picking
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__picking_id
+msgid "Transfer"
+msgstr "Trasferimento"
+
+#. module: channable_connector_by_luumos
+#: model:ir.actions.act_window,name:channable_connector_by_luumos.action_luumos_channable_transporter
+#: model:ir.ui.menu,name:channable_connector_by_luumos.menu_luumos_channable_transporters
+msgid "Transporters"
+msgstr "Vettori"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_form
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_job_view_list
+msgid "Try Again"
+msgstr "Riprova"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__activity_exception_decoration
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__activity_exception_decoration
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo di attività eccezione sul record."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__stock_buffer
+msgid "Units held back from every product, against overselling."
+msgstr ""
+"Unità trattenute per ogni prodotto, per evitare di vendere più di quanto "
+"disponibile."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "Update Transporter List"
+msgstr "Aggiorna elenco vettori"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.actions.act_window,help:channable_connector_by_luumos.action_luumos_channable_transporter
+msgid ""
+"Use Update Transporter List on a connection to fetch the official list, then choose\n"
+"               one on each shipping method."
+msgstr ""
+"Usa Aggiorna elenco vettori in una connessione per recuperare l'elenco ufficiale, quindi scegline\n"
+"               uno per ogni metodo di spedizione."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__pricelist_id
+msgid ""
+"Used for orders in its currency. For any other currency, the first pricelist"
+" in that currency is used."
+msgstr ""
+"Utilizzato per gli ordini nella sua valuta. Per qualsiasi altra valuta viene"
+" utilizzato il primo listino prezzi in quella valuta."
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__value
+msgid "Value"
+msgstr "Valore"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__require_tracking
+msgid "Wait for the Tracking Number"
+msgstr "Attendi il codice di tracciabilità"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__sale_order__luumos_channable_status__waiting
+msgid "Waiting"
+msgstr "In attesa"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__cancel_delay
+msgid "Waiting Time (Minutes)"
+msgstr "Tempo di attesa (minuti)"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_sale_order__luumos_channable_unpaid
+msgid "Waiting for Payment"
+msgstr "In attesa di pagamento"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__stock_picking__luumos_channable_shipment__part
+msgid "Waiting for the Rest of an Item"
+msgstr "In attesa del resto di un articolo"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields.selection,name:channable_connector_by_luumos.selection__stock_picking__luumos_channable_shipment__waiting
+msgid "Waiting for the Tracking Number"
+msgstr "In attesa del codice di tracciabilità"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__warehouse_id
+msgid "Warehouse"
+msgstr "Magazzino"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_connector__website_message_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_job__website_message_ids
+#: model:ir.model.fields,field_description:channable_connector_by_luumos.field_luumos_channable_return__website_message_ids
+msgid "Website Messages"
+msgstr "Messaggi sito web"
+
+#. module: channable_connector_by_luumos
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_connector__website_message_ids
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_job__website_message_ids
+#: model:ir.model.fields,help:channable_connector_by_luumos.field_luumos_channable_return__website_message_ids
+msgid "Website communication history"
+msgstr "Cronologia comunicazioni sito web"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_listing_view_search
+msgid "With a Problem"
+msgstr "Con un problema"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_return_view_search
+msgid "Without Order"
+msgstr "Senza ordine"
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.actions.act_window,help:channable_connector_by_luumos.action_luumos_channable_connector
+msgid ""
+"You find the company ID and the API token under Company settings, Channable API,\n"
+"               and the project ID in the settings of the project."
+msgstr ""
+"L'ID azienda e il token API si trovano nelle impostazioni dell'azienda, alla voce Channable API,\n"
+"               mentre l'ID progetto si trova nelle impostazioni del progetto."
+
+#. module: channable_connector_by_luumos
+#: model_terms:ir.ui.view,arch_db:channable_connector_by_luumos.luumos_channable_connector_view_form
+msgid "e.g. Marketplaces Europe"
+msgstr "es. Marketplace Europa"

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_luumos_channable_root" name="Channable" sequence="65"
+              web_icon="channable_connector_by_luumos,static/description/icon.png"
+              groups="sales_team.group_sale_salesman"/>
+    <menuitem id="menu_luumos_channable_orders" name="Orders" parent="menu_luumos_channable_root"
+              action="action_luumos_channable_order" sequence="10"/>
+    <menuitem id="menu_luumos_channable_returns" name="Returns" parent="menu_luumos_channable_root"
+              action="action_luumos_channable_return" sequence="20"/>
+    <menuitem id="menu_luumos_channable_listings" name="Stock" parent="menu_luumos_channable_root"
+              action="action_luumos_channable_listing" sequence="30"/>
+    <menuitem id="menu_luumos_channable_jobs" name="Tasks" parent="menu_luumos_channable_root"
+              action="action_luumos_channable_job" sequence="40"/>
+    <menuitem id="menu_luumos_channable_configuration" name="Configuration" parent="menu_luumos_channable_root"
+              sequence="90" groups="sales_team.group_sale_manager"/>
+    <menuitem id="menu_luumos_channable_connectors" name="Connections" parent="menu_luumos_channable_configuration"
+              action="action_luumos_channable_connector" sequence="10"/>
+    <menuitem id="menu_luumos_channable_transporters" name="Transporters" parent="menu_luumos_channable_configuration"
+              action="action_luumos_channable_transporter" sequence="20"/>
+    <menuitem id="menu_luumos_channable_logs" name="Requests" parent="menu_luumos_channable_configuration"
+              action="action_luumos_channable_log" sequence="30"/>
+</odoo>

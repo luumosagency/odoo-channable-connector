@@ -1,0 +1,15 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_luumos_channable_connector_user,luumos.channable.connector user,model_luumos_channable_connector,sales_team.group_sale_salesman,1,0,0,0
+access_luumos_channable_connector_manager,luumos.channable.connector manager,model_luumos_channable_connector,sales_team.group_sale_manager,1,1,1,1
+access_luumos_channable_job_user,luumos.channable.job user,model_luumos_channable_job,sales_team.group_sale_salesman,1,0,0,0
+access_luumos_channable_job_manager,luumos.channable.job manager,model_luumos_channable_job,sales_team.group_sale_manager,1,1,1,1
+access_luumos_channable_listing_user,luumos.channable.listing user,model_luumos_channable_listing,sales_team.group_sale_salesman,1,0,0,0
+access_luumos_channable_listing_manager,luumos.channable.listing manager,model_luumos_channable_listing,sales_team.group_sale_manager,1,1,1,1
+access_luumos_channable_return_user,luumos.channable.return user,model_luumos_channable_return,sales_team.group_sale_salesman,1,0,0,0
+access_luumos_channable_return_manager,luumos.channable.return manager,model_luumos_channable_return,sales_team.group_sale_manager,1,1,1,1
+access_luumos_channable_log_manager,luumos.channable.log manager,model_luumos_channable_log,sales_team.group_sale_manager,1,0,0,1
+access_luumos_channable_transporter_user,luumos.channable.transporter user,model_luumos_channable_transporter,sales_team.group_sale_salesman,1,0,0,0
+access_luumos_channable_transporter_manager,luumos.channable.transporter manager,model_luumos_channable_transporter,sales_team.group_sale_manager,1,1,1,1
+access_luumos_channable_connector_stock,luumos.channable.connector stock,model_luumos_channable_connector,stock.group_stock_user,1,0,0,0
+access_luumos_channable_return_stock,luumos.channable.return stock,model_luumos_channable_return,stock.group_stock_user,1,0,0,0
+access_luumos_channable_transporter_stock,luumos.channable.transporter stock,model_luumos_channable_transporter,stock.group_stock_user,1,0,0,0

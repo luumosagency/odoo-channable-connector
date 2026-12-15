@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="luumos_channable_connector_company_rule" model="ir.rule">
+        <field name="name">Channable connector: own companies</field>
+        <field name="model_id" ref="model_luumos_channable_connector"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="luumos_channable_job_company_rule" model="ir.rule">
+        <field name="name">Channable job: own companies</field>
+        <field name="model_id" ref="model_luumos_channable_job"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="luumos_channable_listing_company_rule" model="ir.rule">
+        <field name="name">Channable listing: own companies</field>
+        <field name="model_id" ref="model_luumos_channable_listing"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="luumos_channable_return_company_rule" model="ir.rule">
+        <field name="name">Channable return: own companies</field>
+        <field name="model_id" ref="model_luumos_channable_return"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="luumos_channable_log_company_rule" model="ir.rule">
+        <field name="name">Channable log: own companies</field>
+        <field name="model_id" ref="model_luumos_channable_log"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+</odoo>

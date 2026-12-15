@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_product_view_form" model="ir.ui.view">
+        <field name="name">product.product.form.luumos.channable</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_normal_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='sales']/group[@name='sale']" position="inside">
+                <group string="Marketplaces" name="luumos_channable">
+                    <field name="luumos_channable_exclude"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_product_view_easy_form" model="ir.ui.view">
+        <field name="name">product.product.easy.form.luumos.channable</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_variant_easy_edit_view"/>
+        <field name="arch" type="xml">
+            <field name="barcode" position="after">
+                <field name="luumos_channable_exclude"/>
+            </field>
+        </field>
+    </record>
+</odoo>
