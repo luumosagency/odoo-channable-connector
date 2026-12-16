@@ -6,10 +6,10 @@ sales orders**, and shipments, cancellations, return decisions and stock go
 back to Amazon, Bol, Kaufland, Zalando and every other channel you run through
 Channable.
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.png">
   <img src="docs/banner-light.png" alt="Channable, connected to Odoo by Luumos" width="100%">
-</picture>
+</picture></p>
 
 Need it adapted to your marketplaces or your warehouse? See
 [Work with Luumos](#work-with-luumos).
